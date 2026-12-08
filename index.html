@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mundo Infantil Premium - Descargar App</title>
+    <style>
+        /* Reset básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #4a148c;
+            /* Usamos la imagen 3D de fondo adaptada a la pantalla */
+            background-image: url('fondo-mundo-infantil.jpg');
+            background-position: center top;
+            background-repeat: no-repeat;
+            background-size: cover;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Capa transparente para que el contenido de arriba sea interactivo */
+        .contenedor-principal {
+            width: 100%;
+            max-width: 1200px;
+            min-height: 100vh;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+        }
+
+        /* El botón de descarga real colocado en el centro */
+        .boton-descarga-real {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+            background: linear-gradient(180deg, #32cd32 0%, #00a800 100%);
+            color: #ffffff;
+            font-size: 24px;
+            font-weight: 800;
+            text-decoration: none;
+            text-transform: uppercase;
+            padding: 18px 45px;
+            border-radius: 50px;
+            border: 4px solid #ffffff;
+            box-shadow: 0 8px 25px rgba(0, 168, 0, 0.6), inset 0 4px 10px rgba(255, 255, 255, 0.5);
+            margin-top: 38%; /* Se ajusta para quedar encima del botón verde de la imagen */
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+            animation: latido 2s infinite;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+
+        @media (max-width: 768px) {
+            .boton-descarga-real {
+                margin-top: 48%; /* Ajuste para pantallas móviles */
+                font-size: 18px;
+                padding: 14px 30px;
+            }
+        }
+
+        .boton-descarga-real:hover {
+            transform: scale(1.08);
+            box-shadow: 0 10px 30px rgba(0, 200, 0, 0.8);
+        }
+
+        .boton-descarga-real img {
+            width: 32px;
+            height: 32px;
+        }
+
+        /* Animación para que el botón llame la atención */
+        @keyframes latido {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.04); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="contenedor-principal">
+        <!-- BOTÓN DE DESCARGA: Cambia '#' por el link de tu app o APK cuando lo tengas -->
+        <a href="#" class="boton-descarga-real" id="btnDescargar">
+            <svg style="width:28px;height:28px;fill:currentColor" viewBox="0 0 24 24">
+                <path d="M19.35 10.04C18.67 6.59 15.64 4 12 4 9.11 4 6.6 5.64 5.35 8.04 2.34 8.36 0 10.91 0 14c0 3.31 2.69 6 6 6h13c2.76 0 5-2.24 5-5 0-2.64-2.05-4.78-4.65-4.96zM17 13l-5 5-5-5h3V9h4v4h3z"/>
+            </svg>
+            DESCARGAR APLICACIÓN
+        </a>
+    </div>
+
+    <script>
+        // Este script puede llevar el conteo de descargas o redirigir al enlace de tu app
+        document.getElementById('btnDescargar').addEventListener('click', function(e) {
+            // Aquí irá el enlace directo a tu app cuando la subas
+            alert('¡Iniciando descarga de Mundo Infantil! Preparando videos...');
+        });
+    </script>
+
+</body>
+</html>
